@@ -1,23 +1,31 @@
 Aquest joc ha sigut creat per l'avaluació única de Disseny i desenvolupament de jocs web en en grau de GDDV.
 
 # Introducció
+
 És un joc de plataformes creat utilitzant VUE.js i Phaser.io. 
+En un principi volia crear un joc amb una mecànica semblant al PacMan, la qual recollies les estrelles en un mateix nivell i un cop les recollies totes es resetejava i augmentava la dificultat. M'hauria agradat poder crear un ScoreBoard en el menú principal per poder comparà diferents Scores i veure qui és el millor, però per raons de temps no he pogut.
 
 # Descripció del disseny del joc 
-El joc consisteix en un unic nivell en el qual el jugador haurà de recollir estrelles per aconseguir la maxima puntuació possible, evitar les bombes i a l'enemic. Un cop recollides totes les estrelles es creen una altre vegades les estrelles, una bomba més i l'enemic augmenta la seva velositat.
+
+El joc consisteix en un únic nivell en el qual el jugador haurà de recollir estrelles per aconseguir la màxima puntuació possible, evitar les bombes i a l'enemic. Un cop recollides totes les estrelles es creen una altre vegades les estrelles, una bomba més i l'enemic augmenta la seva velocitat.
 
 ## Habilitats:
+
 ### Doble Jump:
-El jugador pot utilitzar un segon salt quan està a l'aire, tant si es perque ha utilitzat el salt normal o ha caigut d'una plataforma.
+
+El jugador pot utilitzar un segon salt quan està a l'aire, tant si es perquè ha utilitzat el salt normal o ha caigut d'una plataforma.
 
 ### Dash:
-El jugador pot transportar-se una distancia fica en la direcció selecionada, lo que l'hi permet avitar qualsevol obstacle en el camí. Aquesta avilitat te un DashCooldown de 2 segons.
+
+El jugador pot transportar-se una distancia fixa en la direcció seleccionada, lo que l'hi permet evitar qualsevol obstacle en el camí. Aquesta habilitat te un Cooldown de 2 segons.
 
 ### Ground Pound:
-Si el jugador està a l'aire el jugador pot utilitzar el ground Pound lo qual el farà baixar més ràpid i si entre amb contacte amb l'enemic el desactivarà durant un temps. Per cada cop que inhabilitis a l'enemic el temps desactivat serà més curt.
+
+Si el jugador està a l'aire pot utilitzar el ground Pound lo qual el farà baixar més ràpid i si entre amb contacte amb l'enemic el desactivarà durant un temps. Per cada cop que inhabilitis a l'enemic el temps desactivat serà més curt.
 
 ## Enemic:
-Un enemic que es dirigeix cap a la posició del jugador, si es troca amb el jugador es Game Over
+
+Un enemic que es dirigeix cap a la posició del jugador, si es troca amb el jugador es Game Over. La seva velocitat i vida esta afectada per el nivell de dificultat. Per fe que per-hi vida el jugador haurà de fe Ground Pound sobre d'ell.
 
 # Descripció de les parts més rellevants de la implementació
 
@@ -28,6 +36,8 @@ Segueix quasi la mateixa estructura que el Memory amb l'únic detall del el logo
 ## Joc:
 
 El joc base es el donat a classe o també el vaig trobar per tutorials.
+
+Per la implementació del moviment l'enemic he calculat el vector normal cap el jugador i he fet que l'enemic es mogui amb una velocitat cap allà.
 
 ## Save/Load:
 
