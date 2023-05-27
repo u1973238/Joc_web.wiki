@@ -41,7 +41,7 @@ Per la implementació del moviment l'enemic he calculat el vector normal cap el 
 
 ## Save/Load:
 
-Es pot guardar la partida en el menu de pause i caregar-la des del menu principal. He utilitzat l'estructura donada als exemples de classe utilitzant el VUE.js. He tingut molts problemes amb el carregar la partida, ja que no se per quin motiu el joc no funciona i no detecta les col·lisions ni amb les estrelles ni amb els obstacles.
+Es pot guardar la partida en el menu de pause i caregar-la des del menu principal. He utilitzat l'estructura donada als exemples de classe utilitzant el VUE.js. He tingut molts problemes amb el carregar la partida, ja que no se per quin motiu el joc no funciona i no detecta les col·lisions ni amb les estrelles ni amb els obstacles. L'error ve provocat per l'enemic, ja que si no es crea el load funciona be.
 
 ## Pause:
 
